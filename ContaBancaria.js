@@ -8,9 +8,19 @@ class ContaBancaria {
         return this.saldo;
     }
 
-    // NOVO MÉTODO (Implementação Mínima)
     depositar(valor) {
-        this.saldo += valor; 
+        // 1. Validação de Tipo (Requisito de Qualidade)
+        if (typeof valor !== 'number') {
+            return false;
+        }
+        
+        // 2. Validação de Valor (Requisito: valores <= 0)
+        if (valor <= 0) {
+            return false;
+        }
+
+        this.saldo += valor;
+        return true;
     }
 }
 
