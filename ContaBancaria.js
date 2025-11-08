@@ -22,6 +22,14 @@ class ContaBancaria {
         this.saldo += valor;
         return true;
     }
+    
+}
+class ContaBancaria {
+
+    sacar(valor) {
+        
+        this.saldo -= valor;
+    }
 }
 
 module.exports = ContaBancaria;
